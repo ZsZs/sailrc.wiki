@@ -1,0 +1,1 @@
+![Domain Model](https://github.com/ZsZs/sailrc/blob/master/documentation/images/Domain%20Model%20-%20Overview.jpg)
