@@ -1,0 +1,1 @@
+![Global Use Cases](https://github.com/ZsZs/sailrc/blob/master/documentation/images/Global%20Use%20Cases%20-%20Overview.jpg)
