@@ -1,7 +1,11 @@
 # Welcome to the SailRC wiki!
-
-### To understand the functionality of SailRC please read the [[Use Case Model|Use Case Model]]
-
+The content here primarily targets those who want to contribute to the development of SailRC.
+## Requirements
+### [[Use Case Model|Use Case Model]]
+Helps to have an overview of the functionality of SailRC and it describes the individual use cases in detail.
+### Click Dummy
+Facilitates to early develop the graphical design and experiment with usability.
+ 
 ### To understand the domain of sail race please read the [[Domain Model|Domain Model]]
 
 ### To understand the components of SailRC and how it uses global services please read [[Component Model|Component Model]]
