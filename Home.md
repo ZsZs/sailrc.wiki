@@ -14,6 +14,10 @@ Helps to understand the system context, the interfaces, services that SailRC use
 ### [[Design Model|Design Model]]
 Describes at first the layered, component architecture of SailRC and then goes into details by describing them.
 ## Implementation
-## Test
-## Deployment
-## Project Management
+Describes the development tools used, the source code management, and many other developer tasks in detail.
+## [[Test|Test]]
+Describes how the entire source code, running application is tested on various levels.
+## [[Deployment|Deployment]]
+Describes the various development, test, production environments and how the continuous integration, deployment pipeline works.
+## [[Project Management|Project Management]]
+Describes how the requirements are estimated, scheduled, and then verified.
