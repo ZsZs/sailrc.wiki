@@ -2,12 +2,17 @@
 The content here primarily targets those who want to contribute to the development of SailRC.
 ## Requirements
 ### [[Use Case Model|Use Case Model]]
-Helps to have an overview of the functionality of SailRC and it describes the individual use cases in detail.
+Helps to get an overview of the functionality of SailRC and it describes the individual use cases in detail.
 ### [[Wireframe and MockUp|Component Model]]
 Facilitates to early develop the graphical design and experiment with usability. We use Balsamiq for [[prototyping|https://balsamiq.cloud/szesbm9/projects]].
 Another way to understand the requirements is to get familiar with the:
 ### [[Domain Model|Domain Model]]
-
-### To understand the components of SailRC and how it uses global services please read [[Component Model|Component Model]]
-
-### To understand the design of SailRC please read the [[Design Model|Design Model]]
+which describes the domain concepts in the sailing race and their representation in the system.
+## Design
+### [[Component Model|Component Model]]
+Helps to understand the system context, the interfaces, services that SailRC uses, and also the rough intern component structure.
+### [[Design Model|Design Model]]
+Describes at first the layered, component architecture of SailRC and then goes into details by describing them.
+## Implementation
+## Test
+## Deployment
