@@ -3,7 +3,7 @@ The content here primarily targets those who want to contribute to the developme
 ## Requirements
 ### [[Use Case Model|Use Case Model]]
 Helps to have an overview of the functionality of SailRC and it describes the individual use cases in detail.
-### Click Dummy
+### Wireframe and MockUp
 Facilitates to early develop the graphical design and experiment with usability.
  
 ### To understand the domain of sail race please read the [[Domain Model|Domain Model]]
