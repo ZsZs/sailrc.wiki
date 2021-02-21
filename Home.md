@@ -4,9 +4,9 @@ The content here primarily targets those who want to contribute to the developme
 ### [[Use Case Model|Use Case Model]]
 Helps to have an overview of the functionality of SailRC and it describes the individual use cases in detail.
 ### Wireframe and MockUp
-Facilitates to early develop the graphical design and experiment with usability.
- 
-### To understand the domain of sail race please read the [[Domain Model|Domain Model]]
+Facilitates to early develop the graphical design and experiment with usability. We use Balsamiq for [[prototyping|https://balsamiq.cloud/szesbm9/projects]].
+Another way to understand the requirements is to get familiar with the:
+### [[Domain Model|Domain Model]]
 
 ### To understand the components of SailRC and how it uses global services please read [[Component Model|Component Model]]
 
